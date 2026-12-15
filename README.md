@@ -4,6 +4,8 @@ A chic, professional admin panel dashboard built with **vanilla HTML, CSS and Ja
 
 **Live demo:** https://hell-developer.github.io/admin-panel-dashboard/
 
+![AdminPanel dashboard preview](assets/screenshot.png)
+
 ## Features
 
 - **Six views in one page** — Dashboard, Users, Orders, Products, Analytics and Settings, switched instantly with a single-page-app feel.
